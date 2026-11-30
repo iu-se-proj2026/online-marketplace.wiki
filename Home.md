@@ -1,3 +1,3 @@
 Welcome to the online-marketplace wiki!
 
-# Out Vision
+# Our Vision
